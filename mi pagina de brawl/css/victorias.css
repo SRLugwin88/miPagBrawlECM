@@ -1,0 +1,69 @@
+
+
+body{
+
+margin: 0;
+
+}
+
+header{
+
+  background-color: lime;
+padding: 5%;
+
+
+
+
+
+}
+
+header h1{
+
+display: flex;
+justify-content: center;
+}
+
+header a{
+
+display: inline-block;
+width: 90px;
+height: 50px;
+
+position: absolute;
+  top: 0;
+  right: 0;
+text-align: center;
+background-color: rgb(17, 0, 255);
+color: white;
+
+
+}
+
+
+.espacio1{
+
+height: 300px;
+
+
+}
+
+.espacio2{
+
+height: 150px;
+
+
+}
+
+
+
+section{
+
+display: flex;
+flex-direction: column;
+justify-content: end;
+text-align: center;
+
+
+
+}
+
