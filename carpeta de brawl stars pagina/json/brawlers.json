@@ -1,0 +1,70 @@
+[
+
+
+
+{
+
+
+"id":"1",
+"nombre" :"COLT",
+"salud" : "7100",
+"categoria":"Destructor",
+"velocidadDeMovimiento":"Rapido",
+"ataque":"Revolveres",
+"dano":"720x6",
+"alcance":"Largo",
+"velocidadDeRecarga":"Muy Rapido",
+"superAtaque":"Tormenta de Balas",
+"danoSuper":"640x12",
+"alcanceSuper":"Muy Largo"
+
+
+},
+
+
+{
+"id":"2",
+"nombre" :"PIPER",
+"salud" : "5600",
+"categoria":"Tiro de Elite",
+"velocidadDeMovimiento":"Normal",
+"ataque":"Disparaguas",
+"dano":"3600",
+"alcance":"Muy Largo",
+"velocidadDeRecarga":"Muy Lenta",
+"superAtaque":"Salto explosivo",
+"danoSuper":"1800",
+"alcanceSuper":"Largo"
+
+
+
+
+
+
+},
+
+
+{
+
+
+ "id":"3",   
+"nombre" :"MAX",
+"salud" : "7000",
+"categoria":"Apoyo",
+"velocidadDeMovimiento":"Rapido",
+"ataque":"Tiroteo Veloz",
+"dano":"640x4",
+"alcance":"Largo",
+"velocidadDeRecarga":"Muy Rapido",
+"superAtaque":"Como las Balas",
+"danoSuper":"",
+"alcanceSuper":"Medio"
+
+
+
+
+}
+
+
+
+]
