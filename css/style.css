@@ -142,6 +142,35 @@ parte de los counters de brawlers
 
 */
 
+
+.grilla-counters{
+
+display: flex;
+
+justify-content: center;
+
+ /*parte q controla el fondo de esta seccion */  
+background-image: url("../assets/StarNovaFondoCounters.jpeg");
+background-repeat: no-repeat;
+background-size: 100% 100%;
+min-height: 50vh;
+
+
+}
+
+
+#titulo-counters{
+
+display: flex;
+justify-content: center;
+
+
+}
+
+
+
+
+
 /*para el tamaño de los los elementos*/
 .grilla-counters article {
   width: 80%;
@@ -181,7 +210,7 @@ grid-template-columns: 1fr 1fr 1fr;
 }
 
 
-/*aqui es para ajustar la posicion de las imganes 
+/*aqui es para ajustar la posicion de las imgenes 
 que queden debajo del nombre de cada brawler*/
 
 
@@ -220,9 +249,12 @@ justify-self: center;
 
 
 /*
-apartado de acomodar los resultados de cado brawler osea los counters
+apartado de acomodar los resultados de cada brawler osea los counters
 
 */
+
+
+
 
 
 
@@ -236,7 +268,18 @@ flex-direction: column;
 border: solid;
 
 
+
 }
+
+
+/* para que cada resultado quede siempre en su columna */
+.grilla-counters div #counterResultadoColt   { grid-column: 1; grid-row: 3; }
+.grilla-counters div #counterResultadoShelly { grid-column: 2; grid-row: 3; }
+.grilla-counters div #counterResultadoSpike  { grid-column: 3; grid-row: 3; }
+
+
+
+
 
 /*para hacer desaparecer las img de los counters*/
 
@@ -247,18 +290,5 @@ border: solid;
 
 
 
-.grilla-counters{
 
-display: flex;
-
-justify-content: center;
-
- /*parte q controla el fondo de esta seccion */  
-background-image: url("../assets/StarNovaFondoCounters.jpeg");
-background-repeat: no-repeat;
-background-size: 100% 100%;
-min-height: 50vh;
-
-
-}
 
