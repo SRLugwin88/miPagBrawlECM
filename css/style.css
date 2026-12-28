@@ -290,5 +290,21 @@ border: solid;
 
 
 
+/*Apartado que controla los metas*/
 
 
+
+#metas{
+
+display: grid;
+justify-content: center;
+
+
+background-image: url("../assets/imagenMetaMax.jpeg");
+
+background-repeat: no-repeat;
+background-size: 100% 100%;
+min-height: 50vh;
+
+
+}
